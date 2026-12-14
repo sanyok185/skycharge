@@ -28,14 +28,19 @@ p,li{text-wrap:pretty}
 .btn:hover{background:#E9A91C !important;box-shadow:0 6px 16px -8px rgba(17,20,24,.45);transform:translateY(-1px)}
 .btn:active{transform:translateY(0);box-shadow:none}
 .btn:focus-visible,.nav-link:focus-visible,.foot-link:focus-visible,.text-link:focus-visible{outline:2px solid #111418;outline-offset:3px}
+.nav-link,.logo{position:relative;isolation:isolate}
+.nav-link::before,.logo::before{content:"";position:absolute;z-index:-1;pointer-events:none;opacity:0;transition:opacity .45s ease-out;border-radius:50%}
+.nav-link::before{inset:-16px -22px;background:radial-gradient(ellipse at center,rgba(245,184,46,.55) 0%,rgba(245,184,46,.22) 45%,rgba(245,184,46,0) 72%)}
+.logo::before{left:-20px;top:50%;width:66px;height:66px;margin-top:-33px;background:radial-gradient(circle at center,rgba(245,184,46,.7) 0%,rgba(245,184,46,.25) 45%,rgba(245,184,46,0) 72%)}
+.nav-link:hover::before,.logo:hover::before{opacity:1}
 .nav-link{transition:text-shadow .45s ease-out}
-.nav-link:hover{text-shadow:0 0 1px rgba(245,184,46,.6),0 0 10px rgba(245,184,46,.75),0 0 24px rgba(245,184,46,.45)}
+.nav-link:hover{text-shadow:0 0 2px rgba(245,184,46,1),0 0 8px rgba(245,184,46,1),0 0 18px rgba(245,184,46,.85),0 0 34px rgba(245,184,46,.6)}
 .logo svg{transition:filter .45s ease-out}
 .logo path{transition:fill .45s ease-out}
-.logo:hover svg{filter:drop-shadow(0 0 4px rgba(245,184,46,.9)) drop-shadow(0 0 14px rgba(245,184,46,.55))}
+.logo:hover svg{filter:drop-shadow(0 0 3px rgba(245,184,46,1)) drop-shadow(0 0 10px rgba(245,184,46,.95)) drop-shadow(0 0 22px rgba(245,184,46,.7))}
 .logo:hover path{fill:#F5B82E}
 .logo{transition:text-shadow .45s ease-out}
-.logo:hover{text-shadow:0 0 10px rgba(245,184,46,.65),0 0 24px rgba(245,184,46,.4)}
+.logo:hover{text-shadow:0 0 2px rgba(245,184,46,.9),0 0 10px rgba(245,184,46,.9),0 0 24px rgba(245,184,46,.6)}
 .logo:focus-visible{outline:2px solid #111418;outline-offset:3px}
 .foot-link{transition:color .18s ease}
 .foot-link:hover{color:#111418 !important;text-decoration:underline !important;text-underline-offset:4px}
