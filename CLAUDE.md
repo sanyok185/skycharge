@@ -2,6 +2,9 @@
 
 Fictional company that sells and installs solar systems with battery backup. Based in Lviv, installs across Ukraine. Site language: **English**. Owner of the project: Санчо (talk to him in Ukrainian).
 
+## Мова спілкування
+- Спілкуватися з власником **тільки українською**. Російську мову не використовувати ніде: ні у відповідях, ні в назвах діалогів, комітів чи файлів.
+
 ## Current state
 - `index.html` — the approved home page, exported 1:1 from the Claude Design canvas. Desktop layout, fixed width 1440 px. Inline styles only.
 - `assets/` — photos. Hero states and the panel/Briukhovychi photos were generated in Higgsfield; the two small project photos (Zhovkva, Rivne) are colour-graded stock and should be replaced.
