@@ -28,16 +28,15 @@ p,li{text-wrap:pretty}
 .btn:hover{background:#E9A91C !important;box-shadow:0 6px 16px -8px rgba(17,20,24,.45);transform:translateY(-1px)}
 .btn:active{transform:translateY(0);box-shadow:none}
 .btn:focus-visible,.nav-link:focus-visible,.foot-link:focus-visible,.text-link:focus-visible{outline:2px solid #111418;outline-offset:3px}
-.nav-link{transition:text-shadow .3s ease}
-.nav-link:hover{text-shadow:0 0 1px rgba(245,184,46,.9),0 0 10px rgba(245,184,46,.85),0 0 22px rgba(245,184,46,.5);animation:lamp-on .45s ease-out 1}
-.logo svg{transition:filter .3s ease}
-.logo path{transition:fill .3s ease}
-.logo:hover svg{filter:drop-shadow(0 0 4px rgba(245,184,46,.95)) drop-shadow(0 0 14px rgba(245,184,46,.6));animation:lamp-on .45s ease-out 1}
+.nav-link{transition:text-shadow .45s ease-out}
+.nav-link:hover{text-shadow:0 0 1px rgba(245,184,46,.6),0 0 10px rgba(245,184,46,.75),0 0 24px rgba(245,184,46,.45)}
+.logo svg{transition:filter .45s ease-out}
+.logo path{transition:fill .45s ease-out}
+.logo:hover svg{filter:drop-shadow(0 0 4px rgba(245,184,46,.9)) drop-shadow(0 0 14px rgba(245,184,46,.55))}
 .logo:hover path{fill:#F5B82E}
-.logo{transition:text-shadow .3s ease}
-.logo:hover{text-shadow:0 0 10px rgba(245,184,46,.7),0 0 22px rgba(245,184,46,.4)}
+.logo{transition:text-shadow .45s ease-out}
+.logo:hover{text-shadow:0 0 10px rgba(245,184,46,.65),0 0 24px rgba(245,184,46,.4)}
 .logo:focus-visible{outline:2px solid #111418;outline-offset:3px}
-@keyframes lamp-on{0%{opacity:.55}20%{opacity:1}35%{opacity:.7}55%{opacity:1}70%{opacity:.85}100%{opacity:1}}
 .foot-link{transition:color .18s ease}
 .foot-link:hover{color:#111418 !important;text-decoration:underline !important;text-underline-offset:4px}
 .text-link{transition:text-underline-offset .18s ease}
